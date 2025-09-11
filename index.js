@@ -73,3 +73,46 @@ function Title(){
 //React Fragment
 //Fragment let you group a list of children without adding extra nodes to the DOM.
 
+// <>.....</>
+
+
+//JSX with Curly Braces
+//It lets you write pure javascript in the curly braces.
+
+/*
+function Title() {
+    return <p>2 * 2 = {2 * 2}</p>;
+}
+*/    
+
+/*
+function Title(){
+    let msg = "hello world!"
+    return <p>message says {msg}</p>
+}
+*/   
+
+
+//Structuring Components
+
+
+//Style Components
+
+/*
+import "./Product.css";
+
+export default function Product() {
+    return (
+        <div className="Product">
+           <h4>Product Title</h4>
+           <p>Product Description</p>
+        </div>
+    );
+}
+
+.Product {
+    border : 1px solid white;
+    margin-bottom : 5px;
+    border-radius : 14px;
+}
+*/
